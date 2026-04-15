@@ -1,1 +1,1 @@
-# django-final-project
+# Final Project
